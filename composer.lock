@@ -4664,12 +4664,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ASINBenin/zm-backoffice.git",
-                "reference": "fc639e0440662f97209d6eb6a37253ff942a25c6"
+                "reference": "8ea75d86f08157760d04ec9ecc991819013c17da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ASINBenin/zm-backoffice/zipball/fc639e0440662f97209d6eb6a37253ff942a25c6",
-                "reference": "fc639e0440662f97209d6eb6a37253ff942a25c6",
+                "url": "https://api.github.com/repos/ASINBenin/zm-backoffice/zipball/8ea75d86f08157760d04ec9ecc991819013c17da",
+                "reference": "8ea75d86f08157760d04ec9ecc991819013c17da",
                 "shasum": ""
             },
             "require": {
@@ -4744,7 +4744,7 @@
             "support": {
                 "source": "https://github.com/ASINBenin/zm-backoffice/tree/dev-dani"
             },
-            "time": "2026-12-07T01:29:52+00:00"
+            "time": "2026-12-14T06:04:19+00:00"
         },
         {
             "name": "monarc/core",
@@ -4752,12 +4752,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ASINBenin/zm-core.git",
-                "reference": "5a740c0dde41955c403453f0b3021d0189541613"
+                "reference": "38ce301aa2fc3f5b0fd0b1698158adf195bf59d4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ASINBenin/zm-core/zipball/5a740c0dde41955c403453f0b3021d0189541613",
-                "reference": "5a740c0dde41955c403453f0b3021d0189541613",
+                "url": "https://api.github.com/repos/ASINBenin/zm-core/zipball/38ce301aa2fc3f5b0fd0b1698158adf195bf59d4",
+                "reference": "38ce301aa2fc3f5b0fd0b1698158adf195bf59d4",
                 "shasum": ""
             },
             "require": {
@@ -4843,7 +4843,7 @@
             "support": {
                 "source": "https://github.com/ASINBenin/zm-core/tree/dev-dani"
             },
-            "time": "2026-12-10T14:32:40+00:00"
+            "time": "2026-12-14T06:04:19+00:00"
         },
         {
             "name": "nikic/php-parser",
